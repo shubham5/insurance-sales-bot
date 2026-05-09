@@ -1,0 +1,23 @@
+# Local development files
+venv/
+env/
+__pycache__/
+*.pyc
+.ipynb_checkpoints
+
+# Environment variables (API Keys)
+.env
+
+# Local database and models
+chroma_db/
+whisper_models/
+*.mp3
+*.wav
+
+# User data
+docs/
+temp/
+
+# OS files
+.DS_Store
+Thumbs.db
